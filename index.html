@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Fisika – Materi Gerak</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      line-height: 1.6;
+    }
+    header {
+      background: #1976d2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1976d2;
+    }
+    .rumus {
+      background: #e3f2fd;
+      padding: 10px;
+      border-left: 5px solid #1976d2;
+      margin: 10px 0;
+    }
+    canvas {
+      display: block;
+      margin: 10px auto;
+      border: 1px solid #ccc;
+      background: #fafafa;
+    }
+    footer {
+      background: #1976d2;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Website Fisika – Materi Gerak</h1>
+  <p>Belajar Konsep Gerak dengan Rumus, Contoh Soal, dan Animasi</p>
+</header>
+
+<section>
+  <h2>Pengantar / Apersepsi</h2>
+  <p>Dalam kehidupan sehari-hari, kita selalu berhadapan dengan peristiwa gerak. Ketika kamu berjalan ke sekolah, naik sepeda, melihat mobil melaju, atau buah jatuh dari pohon, semuanya merupakan contoh <b>gerak</b>. Secara fisika, gerak didefinisikan sebagai perubahan posisi suatu benda terhadap titik acuan tertentu dalam selang waktu.</p>
+  <p>Melalui materi ini, kamu akan mempelajari konsep dasar gerak, jenis-jenis gerak, besaran-besaran yang terlibat, serta penerapannya dalam kehidupan sehari-hari. Pemahaman gerak sangat penting karena menjadi dasar untuk mempelajari materi fisika lainnya.</p>
+</section>
+
+<section>
+  <h2>1. Konsep Dasar Gerak</h2>
+  <p>Untuk memahami gerak, terdapat beberapa besaran fisis yang harus diketahui, yaitu posisi, jarak, perpindahan, waktu, kecepatan, dan percepatan.</p>
+  <div class="rumus">
+    <p>Jarak (s): panjang lintasan yang ditempuh benda (m)</p>
+    <p>Perpindahan (Δx): perubahan posisi awal ke posisi akhir (m)</p>
+    <p>Waktu (t): lama terjadinya gerak (s)</p>
+    <p>Kecepatan rata-rata: v = Δx / t</p>
+    <p>Kelajuan rata-rata: v = s / t</p>
+    <p>Percepatan: a = Δv / t</p>
+  </div>
+  <p><b>Contoh soal:</b> Seorang siswa berjalan dari rumah ke sekolah sejauh 200 m ke timur, kemudian kembali 50 m ke barat. Jika waktu tempuh 50 s, tentukan jarak, perpindahan, dan kecepatan rata-ratanya.</p>
+  <p><b>Penyelesaian:</b><br>
+  Jarak = 200 + 50 = 250 m<br>
+  Perpindahan = 200 − 50 = 150 m ke timur<br>
+  Kecepatan rata-rata = 150 / 50 = 3 m/s</p>
+</section>
+
+<section>
+  <h2>2. Gerak Lurus Beraturan (GLB)</h2>
+  <p>Gerak Lurus Beraturan (GLB) adalah gerak benda pada lintasan lurus dengan kecepatan tetap, sehingga percepatannya nol.</p>
+  <div class="rumus">
+    <p>v = konstan</p>
+    <p>s = v × t</p>
+  </div>
+  <p><b>Ciri-ciri GLB:</b></p>
+  <ul>
+    <li>Lintasan lurus</li>
+    <li>Kecepatan tetap</li>
+    <li>Percepatan nol</li>
+  </ul>
+  <p><b>Contoh soal:</b> Sebuah mobil bergerak lurus dengan kecepatan 20 m/s selama 15 s. Tentukan jarak tempuh mobil tersebut.</p>
+  <p><b>Penyelesaian:</b> s = 20 × 15 = 300 m</p>
+  <canvas id="glb" width="400" height="100"></canvas>
+</section>
+
+<section>
+  <h2>3. Gerak Lurus Berubah Beraturan (GLBB)</h2>
+  <p>GLBB adalah gerak lurus dengan percepatan tetap, sehingga kecepatan benda berubah secara teratur terhadap waktu.</p>
+  <div class="rumus">
+    <p>v = v₀ + at</p>
+    <p>s = v₀t + ½at²</p>
+    <p>v² = v₀² + 2as</p>
+  </div>
+  <p><b>Jenis GLBB:</b></p>
+  <ul>
+    <li>GLBB dipercepat (a searah v)</li>
+    <li>GLBB diperlambat (a berlawanan arah v)</li>
+  </ul>
+  <p><b>Contoh soal:</b> Sebuah benda mula-mula diam, kemudian dipercepat 2 m/s² selama 5 s. Tentukan kecepatan akhir dan jarak tempuh benda.</p>
+  <p><b>Penyelesaian:</b><br>
+  v = 0 + 2 × 5 = 10 m/s<br>
+  s = ½ × 2 × 5² = 25 m</p>
+  <canvas id="glbb" width="400" height="100"></canvas>
+</section>
+
+<section>
+  <h2>4. Gerak Melingkar</h2>
+  <p>Gerak melingkar adalah gerak benda yang lintasannya berbentuk lingkaran dengan kelajuan tetap, tetapi arah kecepatannya selalu berubah.</p>
+  <div class="rumus">
+    <p>Periode: T = t / n</p>
+    <p>Frekuensi: f = 1 / T</p>
+    <p>Kecepatan sudut: ω = 2π / T</p>
+    <p>Kecepatan linear: v = ωr</p>
+    <p>Percepatan sentripetal: aₛ = v² / r</p>
+  </div>
+  <p><b>Contoh soal:</b> Sebuah benda bergerak melingkar dengan jari-jari 0,5 m dan kecepatan 4 m/s. Tentukan percepatan sentripetalnya.</p>
+  <p><b>Penyelesaian:</b> aₛ = 4² / 0,5 = 32 m/s²</p>
+  <canvas id="melingkar" width="200" height="200"></canvas>
+</section>
+
+<footer>
+  <p>© 2025 Website Pembelajaran Fisika</p>
+</footer>
+
+<script>
+  // Animasi GLB
+  const glb = document.getElementById('glb').getContext('2d');
+  let x1 = 0;
+  function animGLB(){
+    glb.clearRect(0,0,400,100);
+    glb.beginPath();
+    glb.arc(x1,50,10,0,Math.PI*2);
+    glb.fill();
+    x1 += 2;
+    if(x1 > 400) x1 = 0;
+    requestAnimationFrame(animGLB);
+  }
+  animGLB();
+
+  // Animasi GLBB
+  const glbb = document.getElementById('glbb').getContext('2d');
+  let x2 = 0, v = 0;
+  function animGLBB(){
+    glbb.clearRect(0,0,400,100);
+    glbb.beginPath();
+    glbb.arc(x2,50,10,0,Math.PI*2);
+    glbb.fill();
+    v += 0.1;
+    x2 += v;
+    if(x2 > 400){ x2 = 0; v = 0; }
+    requestAnimationFrame(animGLBB);
+  }
+  animGLBB();
+
+  // Animasi Gerak Melingkar
+  const cir = document.getElementById('melingkar').getContext('2d');
+  let a = 0;
+  function animCircle(){
+    cir.clearRect(0,0,200,200);
+    let cx = 100 + 60*Math.cos(a);
+    let cy = 100 + 60*Math.sin(a);
+    cir.beginPath();
+    cir.arc(cx,cy,8,0,Math.PI*2);
+    cir.fill();
+    a += 0.05;
+    requestAnimationFrame(animCircle);
+  }
+  animCircle();
+</script>
+
+</body>
+</html>
